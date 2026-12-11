@@ -1,26 +1,69 @@
-# fraud-detection
-A Python-based Streamlit application that detects potentially fraudulent invoices using OCR (Optical Character Recognition) and machine learning anomaly detection
-Invoice Fraud Detection System with OCR & ML Anomaly Detection
-The system extracts invoice details from both CSV files and scanned images, performs feature engineering, calculates risk scores, and classifies invoices as normal or suspicious with detailed fraud reasoning.
+🛡️ Invoice Fraud Detection System
+An AI-powered invoice analysis application built using Python and Streamlit. It uses Machine Learning anomaly detection and Optical Character Recognition (OCR) to identify potentially suspicious invoices.
 
-Key Features:
-OCR extraction from invoice images with advanced preprocessing for improved accuracy
-Automatic detection of Invoice ID, Vendor ID, Item Code, Quantity, Unit Price, and Date
-Anomaly detection using a pre-trained ML model with threshold-based scoring
-Fraud classification with detailed risk scoring and reasons
-Interactive Streamlit dashboard for CSV uploads and image analysis
-Downloadable fraud reports in CSV format
-Configurable detection thresholds and preprocessing options
+🚀 Project Overview
+The Invoice Fraud Detection System analyzes invoice data from CSV files and invoice images. It extracts invoice information, evaluates unusual patterns, calculates risk scores, and highlights potentially fraudulent transactions.
 
-Tech Stack:
-Python 3.x
+✨ Features
+CSV Upload: Upload invoice datasets for analysis.
+OCR Processing: Extract invoice details from uploaded images.
+Machine Learning: Detect unusual invoice patterns using anomaly detection.
+Risk Assessment: Calculate risk scores and categorize suspicious invoices.
+Fraud Analysis: Display possible fraud reasons and risk levels.
+Interactive Dashboard: Visualize invoice statistics and suspicious vendors.
+Report Download: Download fraud analysis results as a CSV file.
+🛠️ Technologies Used
+Python
 Streamlit
-OpenCV & PIL for image processing
-Pytesseract for OCR
-Scikit-learn for anomaly detection
-Pandas & NumPy for data handling
+Pandas
+NumPy
+Scikit-learn
+Pytesseract (OCR)
+Tesseract OCR
+Matplotlib
+📂 Project Structure
+fraud-detection/
+│
+├── app1.py
+├── data_loader.py
+├── data_preprocessing.py
+├── generate_synthetic_data.py
+├── logger_config.py
+├── model_saver.py
+├── model_training.py
+├── train_detect_fraud.py
+├── requirements.txt
+├── packages.txt
+├── models/
+├── test_data/
+└── README.md
+⚙️ Installation and Setup
+Clone the repository:
+git clone https://github.com/Nikhitharangam52/invoice-fraud-detection-System.git
+Navigate to the project folder:
+cd invoice-fraud-detection-System
+Create a virtual environment:
+python -m venv venv
+Activate the environment on Windows:
+venv\Scripts\activate
+Install dependencies:
+pip install -r requirements.txt
+Install Tesseract OCR and configure its executable path if it is not automatically detected.
 
-Use Cases:
-Accounts payable fraud prevention
-Vendor invoice validation
-Financial anomaly detection in enterprises
+Run the application:
+
+streamlit run app1.py
+📊 How It Works
+Upload an invoice CSV file or invoice image.
+Extract and process invoice information.
+Apply feature engineering and machine learning analysis.
+Calculate anomaly scores and risk levels.
+View suspicious invoices and analysis charts.
+Download the analysis report.
+⚠️ Disclaimer
+This application identifies potentially suspicious invoice patterns. A flagged invoice is not necessarily confirmed fraud. All results should be reviewed and verified by a human.
+
+👩‍💻 Author
+Sai Nikhitha Rangam
+
+GitHub: Nikhitharangam52
